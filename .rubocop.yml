@@ -9,13 +9,13 @@
 #
 # See https://docs.rubocop.org/rubocop/configuration
 
-require: rubocop-performance
+plugins: rubocop-performance
 
 AllCops:
   NewCops: enable
-
-Style/StringLiterals:
-  EnforcedStyle: double_quotes
+  Exclude:
+    - caesar-cipher/caesar-cipher.rb
+    - caesar-cipher/spec/caesar_cipher_spec.rb
 
 Style/FrozenStringLiteralComment:
   EnforcedStyle: never
